@@ -1,0 +1,8 @@
+1, income, 50000.00, salary, 2025-11-25 
+2, expense, 1200.00, groceries, 2025-11-26
+3, income, 15000.00, freelance project, 2025-11-27
+4, expense, 3000.00, utilities, 2025-11-28
+5, income, 8000.00, bonus, 2025-11-29
+6, expense, 2500.00, transport, 2025-11-30
+7, income, 22000.00, side business, 2025-12-01
+8, expense, 1800.00, mobile bill, 2025-12-02
