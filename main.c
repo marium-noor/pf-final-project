@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-// structure for each transaction
+// structure of each transaction
 struct Transaction {
   int id;
   char type[10];
@@ -82,7 +82,8 @@ void addTransaction() {
   printf("Enter date (YYYY-MM-DD): ");
   scanf("%s", t.date);
 
-  fprintf(fp, "%d, %s, %.2f, %s, %s \n", t.id, t.type, t.amount, t.category, t.date);
+  fprintf(fp, "%d,%s,%.2f,%s,%s\n", 
+        t.id, t.type, t.amount, t.category, t.date);
   fclose(fp);
 
   printf("Transaction added successfully");
